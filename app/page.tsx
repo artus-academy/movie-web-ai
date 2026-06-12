@@ -3,14 +3,16 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col w-md mx-auto pt-40 h-svh">
-      <Image
-        src="/logo.png"
-        alt="Moogle"
-        width={350}
-        height={350}
-        className="w-full"
-      />
+    <div className="flex flex-col pt-10 min-h-svh">
+      <div className="w-md mx-auto">
+        <Image
+          src="/logo.png"
+          alt="Moogle"
+          width={350}
+          height={350}
+          className="w-full"
+        />
+      </div>
       <Search />
     </div>
   );
