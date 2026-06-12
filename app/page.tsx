@@ -11,6 +11,7 @@ export default function Home() {
           width={350}
           height={350}
           className="w-full"
+          loading="eager"
         />
       </div>
       <Search />
